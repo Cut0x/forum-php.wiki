@@ -2,7 +2,8 @@
 Éditez le fichier **exemple.config.php** et renommez-le **config.php**.
 
 # Config Nginx
-Exemple : ```
+Exemple :
+```
 server {
     listen 80;
     server_name votre-domaine.tld;
@@ -26,7 +27,8 @@ server {
 ```
 
 # Config Apache
-Exemple : ```
+Exemple :
+`
 <VirtualHost *:80>
     ServerName votre-domaine.tld
     DocumentRoot /var/www/forum-php
@@ -40,5 +42,5 @@ Exemple : ```
         SetHandler "proxy:unix:/run/php/php8.2-fpm.sock|fcgi://localhost/"
     </FilesMatch>
 </VirtualHost>
-```
+`
 **Attention !** Assurez-vous que `mod_rewrite` est bien actif.
