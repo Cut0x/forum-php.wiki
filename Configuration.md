@@ -28,7 +28,7 @@ server {
 
 # Config Apache
 Exemple :
-`
+```
 <VirtualHost *:80>
     ServerName votre-domaine.tld
     DocumentRoot /var/www/forum-php
@@ -42,5 +42,5 @@ Exemple :
         SetHandler "proxy:unix:/run/php/php8.2-fpm.sock|fcgi://localhost/"
     </FilesMatch>
 </VirtualHost>
-`
+```
 **Attention !** Assurez-vous que `mod_rewrite` est bien actif.
